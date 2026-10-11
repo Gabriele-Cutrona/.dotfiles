@@ -232,7 +232,7 @@ if [[ $APPS == "y" ]]; then
 
 	sudo pacman -S gparted exfatprogs htop btop --noconfirm
 	
-	sudo pacman -S qemu-full virt-manager swtpm --noconfirm
+	sudo pacman -S qemu-full virt-manager swtpm dnsmasq --noconfirm
 	sudo systemctl enable --now libvirtd
 
 	sudo pacman -S docker docker-compose docker-buildx rclone --noconfirm
